@@ -1,0 +1,9 @@
+# Secrets et fichiers de déploiement générés (jamais publiés)
+.env
+.env.*
+.dev.vars
+deploy/
+tools/patchs/
+node_modules/
+*.log
+.DS_Store

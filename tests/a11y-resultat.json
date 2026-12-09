@@ -1,0 +1,21 @@
+{
+ "base": "http://127.0.0.1:34335",
+ "date": "2026-12-09T18:19:45.797Z",
+ "regles": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa"
+ ],
+ "vues": {
+  "app · bienvenue": [],
+  "app · aujourd'hui": [],
+  "app · papiers (liste ouverte, formulaire de correction ouvert)": [],
+  "app · déclarer (lettre et preuves ouvertes)": [],
+  "app · se faire aider": [],
+  "page /": [],
+  "page /methode": [],
+  "page /confidentialite": [],
+  "page /page-qui-n-existe-pas": []
+ }
+}
