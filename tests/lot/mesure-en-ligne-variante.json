@@ -1,0 +1,198 @@
+{
+ "quand": "2026-12-05T11:09:29.167Z",
+ "base": "https://compta-juste.pages.dev",
+ "duree_ms": 8378,
+ "pages": 106,
+ "pieces_lues": 106,
+ "pieces_attendues": 106,
+ "mouvements_lus": 91,
+ "mouvements_attendus": 91,
+ "champs": {
+  "justes": 1453,
+  "total": 1453,
+  "fautes": []
+ },
+ "rapprochement": {
+  "justes": 91,
+  "total": 91,
+  "fautes": []
+ },
+ "anomalies": {
+  "plantees": 17,
+  "trouvees": 17,
+  "manquees": [],
+  "fausses_alertes": [],
+  "alertes_attendues_hors_plantees": [
+   "seuil_tva| [verifier] Vous êtes à 99 % du seuil de TVA (37 500,00 €)",
+   "echeance_proche|CFE [verifier] CFE : 287,00 € à payer avant le 15 décembre 2026 (dans 10 jours)"
+  ],
+  "detail_trouvees": [
+   "mention_manquante|FAC2026011 [anomalie]",
+   "mention_manquante|FAC2026024 [anomalie]",
+   "tva_en_franchise|FAC2026032 [anomalie]",
+   "delai_excessif|FAC2026036 [anomalie]",
+   "numero_double|FAC2026025 [anomalie]",
+   "numero_manquant|FAC2026017 [verifier]",
+   "impaye_retard|FAC2026028 [verifier]",
+   "rib_change|FF2026103 [anomalie]",
+   "doublon_recue|FF2026101 [anomalie]",
+   "depasse_devis|G20260412 [anomalie]",
+   "arnaque_annuaire|RNE77812 [anomalie]",
+   "siren_absent|PF0091 [verifier]",
+   "urssaf_ca_different|202606 [anomalie]",
+   "urssaf_cotisation_fausse|202608 [anomalie]",
+   "debit_sans_piece|CBRESTAURANTLEFICTIF1403 [verifier]",
+   "debit_sans_piece|PRLVABONNEMENTINCONNU [verifier]",
+   "credit_sans_piece|VIRMDUPONTFICTIF [verifier]"
+  ]
+ },
+ "totaux": {
+  "justes": 23,
+  "total": 23,
+  "detail": [
+   {
+    "k": "nombre de recettes",
+    "appli": 40,
+    "python": 40,
+    "ok": true
+   },
+   {
+    "k": "CA HT encaissé 2026",
+    "appli": 3712500,
+    "python": 3712500,
+    "ok": true
+   },
+   {
+    "k": "encaissé TTC",
+    "appli": 3714300,
+    "python": 3714300,
+    "ok": true
+   },
+   {
+    "k": "chiffre à déclarer (novembre)",
+    "appli": 0,
+    "python": 0,
+    "ok": true
+   },
+   {
+    "k": "cotisations de novembre",
+    "appli": 0,
+    "python": 0,
+    "ok": true
+   },
+   {
+    "k": "cotisations de l'année",
+    "appli": 787050,
+    "python": 787050,
+    "ok": true
+   },
+   {
+    "k": "nombre d'achats",
+    "appli": 38,
+    "python": 38,
+    "ok": true
+   },
+   {
+    "k": "dépenses",
+    "appli": 314518,
+    "python": 314518,
+    "ok": true
+   },
+   {
+    "k": "Urssaf déjà prélevé",
+    "appli": 752912,
+    "python": 752912,
+    "ok": true
+   },
+   {
+    "k": "reste estimé",
+    "appli": 2610932,
+    "python": 2610932,
+    "ok": true
+   },
+   {
+    "k": "seuil TVA de base",
+    "appli": "2026-12-09",
+    "python": "2026-12-09",
+    "ok": true
+   },
+   {
+    "k": "seuil TVA majoré",
+    "appli": "pas_cette_annee",
+    "python": "pas_cette_annee",
+    "ok": true
+   },
+   {
+    "k": "plafond micro",
+    "appli": "pas_cette_annee",
+    "python": "pas_cette_annee",
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-01",
+    "appli": 428500,
+    "python": 428500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-02",
+    "appli": 129000,
+    "python": 129000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-03",
+    "appli": 114500,
+    "python": 114500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-04",
+    "appli": 310500,
+    "python": 310500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-05",
+    "appli": 777000,
+    "python": 777000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-06",
+    "appli": 336000,
+    "python": 336000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-07",
+    "appli": 545500,
+    "python": 545500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-08",
+    "appli": 243000,
+    "python": 243000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-09",
+    "appli": 187000,
+    "python": 187000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-10",
+    "appli": 641500,
+    "python": 641500,
+    "ok": true
+   }
+  ]
+ },
+ "lecture": {
+  "attente": 0,
+  "ignorees": [],
+  "erreurs": []
+ }
+}

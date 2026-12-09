@@ -1,0 +1,30 @@
+{
+ "nb_recettes": 40,
+ "ca_ht": 4064500,
+ "encaisse_ttc": 4102500,
+ "par_mois": {
+  "2026-01": 306000,
+  "2026-02": 689000,
+  "2026-03": 98500,
+  "2026-04": 432000,
+  "2026-05": 471000,
+  "2026-06": 253000,
+  "2026-07": 294000,
+  "2026-08": 354000,
+  "2026-09": 708000,
+  "2026-10": 105500,
+  "2026-11": 353500
+ },
+ "a_declarer_novembre": 353500,
+ "cotisations_novembre": 74942,
+ "cotisations_annee": 861674,
+ "nb_achats": 38,
+ "depenses": 306068,
+ "urssaf_preleve": 756368,
+ "reste_estime": 2896758,
+ "seuil_tva_base": "atteint",
+ "seuil_tva_majore": "2026-12-11",
+ "seuil_micro": "pas_cette_annee",
+ "mouvements": 91,
+ "mouvements_avec_piece": 88
+}

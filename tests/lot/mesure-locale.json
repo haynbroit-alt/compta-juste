@@ -1,0 +1,204 @@
+{
+ "quand": "2026-12-09T18:18:57.429Z",
+ "base": "http://127.0.0.1:39813",
+ "duree_ms": 8149,
+ "pages": 106,
+ "pieces_lues": 106,
+ "pieces_attendues": 106,
+ "mouvements_lus": 91,
+ "mouvements_attendus": 91,
+ "champs": {
+  "justes": 1453,
+  "total": 1453,
+  "fautes": []
+ },
+ "rapprochement": {
+  "justes": 91,
+  "total": 91,
+  "fautes": []
+ },
+ "anomalies": {
+  "plantees": 17,
+  "trouvees": 17,
+  "manquees": [],
+  "fausses_alertes": [],
+  "alertes_attendues_hors_plantees": [
+   "seuil_tva| [verifier] Vous avez dépassé 37 500,00 € cette année",
+   "echeance_proche|CFE [verifier] CFE : 287,00 € à payer avant le 15 décembre 2026 (dans 10 jours)"
+  ],
+  "detail_trouvees": [
+   "mention_manquante|FAC2026011 [anomalie]",
+   "mention_manquante|FAC2026024 [anomalie]",
+   "tva_en_franchise|FAC2026032 [anomalie]",
+   "delai_excessif|FAC2026036 [anomalie]",
+   "numero_double|FAC2026025 [anomalie]",
+   "numero_manquant|FAC2026017 [verifier]",
+   "impaye_retard|FAC2026028 [verifier]",
+   "rib_change|FF2026103 [anomalie]",
+   "doublon_recue|FF2026101 [anomalie]",
+   "depasse_devis|G20260412 [anomalie]",
+   "arnaque_annuaire|RNE77812 [anomalie]",
+   "siren_absent|PF0091 [verifier]",
+   "urssaf_ca_different|202606 [anomalie]",
+   "urssaf_cotisation_fausse|202608 [anomalie]",
+   "debit_sans_piece|CBRESTAURANTLEFICTIF1403 [verifier]",
+   "debit_sans_piece|PRLVABONNEMENTINCONNU [verifier]",
+   "credit_sans_piece|VIRMDUPONTFICTIF [verifier]"
+  ]
+ },
+ "totaux": {
+  "justes": 24,
+  "total": 24,
+  "detail": [
+   {
+    "k": "nombre de recettes",
+    "appli": 40,
+    "python": 40,
+    "ok": true
+   },
+   {
+    "k": "CA HT encaissé 2026",
+    "appli": 3812500,
+    "python": 3812500,
+    "ok": true
+   },
+   {
+    "k": "encaissé TTC",
+    "appli": 3816100,
+    "python": 3816100,
+    "ok": true
+   },
+   {
+    "k": "chiffre à déclarer (novembre)",
+    "appli": 38000,
+    "python": 38000,
+    "ok": true
+   },
+   {
+    "k": "cotisations de novembre",
+    "appli": 8056,
+    "python": 8056,
+    "ok": true
+   },
+   {
+    "k": "cotisations de l'année",
+    "appli": 808250,
+    "python": 808250,
+    "ok": true
+   },
+   {
+    "k": "nombre d'achats",
+    "appli": 38,
+    "python": 38,
+    "ok": true
+   },
+   {
+    "k": "dépenses",
+    "appli": 298028,
+    "python": 298028,
+    "ok": true
+   },
+   {
+    "k": "Urssaf déjà prélevé",
+    "appli": 767739,
+    "python": 767739,
+    "ok": true
+   },
+   {
+    "k": "reste estimé",
+    "appli": 2706222,
+    "python": 2706222,
+    "ok": true
+   },
+   {
+    "k": "seuil TVA de base",
+    "appli": "atteint",
+    "python": "atteint",
+    "ok": true
+   },
+   {
+    "k": "seuil TVA majoré",
+    "appli": "pas_cette_annee",
+    "python": "pas_cette_annee",
+    "ok": true
+   },
+   {
+    "k": "plafond micro",
+    "appli": "pas_cette_annee",
+    "python": "pas_cette_annee",
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-01",
+    "appli": 18000,
+    "python": 18000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-02",
+    "appli": 151000,
+    "python": 151000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-03",
+    "appli": 274500,
+    "python": 274500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-04",
+    "appli": 199000,
+    "python": 199000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-05",
+    "appli": 827500,
+    "python": 827500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-06",
+    "appli": 726500,
+    "python": 726500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-07",
+    "appli": 624000,
+    "python": 624000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-08",
+    "appli": 292500,
+    "python": 292500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-09",
+    "appli": 63000,
+    "python": 63000,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-10",
+    "appli": 598500,
+    "python": 598500,
+    "ok": true
+   },
+   {
+    "k": "recettes HT 2026-11",
+    "appli": 38000,
+    "python": 38000,
+    "ok": true
+   }
+  ]
+ },
+ "lecture": {
+  "attente": 0,
+  "ignorees": [],
+  "erreurs": []
+ }
+}
