@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compta Juste — vos comptes de micro-entrepreneur, justes et simples</title>
+<meta name="description" content="Notez une recette ou une dépense en un geste, ajoutez tous vos papiers d'un coup : Compta Juste tient votre livre des recettes, vérifie tout selon la loi et vous dit quoi déclarer. Vos données restent sur votre téléphone.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffc72c">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/compta.css">
+</head>
+<body>
+<a class="saut" href="#principal">Aller au contenu</a>
+<header class="haut">
+  <a class="marque" href="/app"><span class="cj" aria-hidden="true">CJ</span><span>Compta Juste</span></a>
+  <span class="etiq">Aperçu</span>
+</header>
+<main id="principal" tabindex="-1">
+
+  <section id="v-bienvenue" class="vue bienvenue" aria-labelledby="t-bienvenue" data-vue="bienvenue" hidden>
+    <h1 id="t-bienvenue" class="titre">Bienvenue</h1>
+    <p>Deux questions, et c'est parti. Tout reste sur ce téléphone.</p>
+    <form class="carte formulaire" id="form-profil" novalidate>
+      <fieldset><legend>1. Vous êtes…</legend>
+        <button type="button" class="choix-l" data-qui="micro" aria-pressed="true"><b>Micro-entrepreneur</b><span>auto-entrepreneur</span></button>
+        <button type="button" class="choix-l" data-qui="particulier" aria-pressed="false"><b>Particulier</b><span>je veux surveiller mes factures et mes dépenses</span></button>
+      </fieldset>
+      <fieldset id="q-activite"><legend>2. Votre activité</legend>
+        <button type="button" class="choix-l" data-act="vente" aria-pressed="false"><b>Je vends des objets ou de la nourriture</b><span>commerce</span></button>
+        <button type="button" class="choix-l" data-act="service_bic" aria-pressed="true"><b>Je fais des services</b><span>artisan, réparation, commerce de services</span></button>
+        <button type="button" class="choix-l" data-act="bnc" aria-pressed="false"><b>Profession libérale</b><span>conseil, formation, création…</span></button>
+      </fieldset>
+      <div id="q-plus">
+        <fieldset><legend>Vous déclarez à l'Urssaf…</legend>
+          <div class="deux"><button type="button" class="choix" data-per="mois" aria-pressed="true">Chaque mois</button><button type="button" class="choix" data-per="trimestre" aria-pressed="false">Chaque trimestre</button></div>
+        </fieldset>
+        <details><summary>Plus de détails (facultatif)</summary>
+          <label for="p-nom">Votre nom (pour les lettres)</label><input id="p-nom" autocomplete="name">
+          <label for="p-siren">Votre SIREN (pour reconnaître vos factures)</label><input id="p-siren" inputmode="numeric" autocomplete="off">
+          <label for="p-debut">Date de début d'activité</label><input id="p-debut" type="date">
+          <label class="ligne case"><input id="p-vl" type="checkbox"> J'ai choisi le versement libératoire de l'impôt</label>
+        </details>
+      </div>
+      <button class="b-geant vert" type="submit">C'est parti</button>
+    </form>
+  </section>
+
+  <section id="v-jour" class="vue" aria-labelledby="t-jour" data-vue="jour">
+    <h1 id="t-jour" class="titre">Aujourd'hui</h1>
+    <p class="date" id="jour-date"></p>
+    <div class="carte gagne" id="gagne"></div>
+    <div class="carte saisie">
+      <h2>Noter en un geste</h2>
+      <label for="i-montant" class="vh">Montant en euros</label>
+      <input id="i-montant" class="montant-in" inputmode="decimal" autocomplete="off" placeholder="0,00 €">
+      <label for="i-quoi" class="petit">Pour quoi ? (facultatif)</label>
+      <input id="i-quoi" autocomplete="off" placeholder="ex. Dépannage chez Mme Martin">
+      <div class="recent" id="recents" role="group" aria-label="Libellés récents"></div>
+      <div class="deux">
+        <button id="b-recette" class="b-geant vert" type="button"><span aria-hidden="true">＋</span> J'ai encaissé</button>
+        <button id="b-depense" class="b-geant rouge" type="button"><span aria-hidden="true">－</span> J'ai payé</button>
+      </div>
+      <button id="b-habitude" class="b-geant" type="button" hidden></button>
+      <label class="b-geant bleu espace" for="f-photo"><span aria-hidden="true">📷</span> Photo d'un ticket ou d'une facture</label>
+      <input id="f-photo" type="file" class="vh" accept="image/*,application/pdf" capture="environment">
+      <p class="info" id="jour-info" role="status" aria-live="polite"></p>
+    </div>
+    <div class="carte" id="seuils"></div>
+    <div class="carte" id="a-faire"></div>
+  </section>
+
+  <section id="v-papiers" class="vue" aria-labelledby="t-papiers" data-vue="papiers" hidden>
+    <h1 id="t-papiers" class="titre">Mes papiers</h1>
+    <label class="b-geant jaune" for="f-lot"><span aria-hidden="true">📄</span> Ajouter mes papiers<small>1 ou 100 · factures, tickets, relevés (PDF ou CSV), Urssaf, impôts, devis, ZIP</small></label>
+    <input id="f-lot" type="file" class="vh" multiple accept="application/pdf,.pdf,image/*,.zip,application/zip,.csv,text/csv">
+    <p class="petit">Les PDF et les relevés CSV sont lus <strong>sur votre téléphone</strong>, sans rien envoyer. Les photos sont lues par une IA de Cloudflare, puis oubliées. <button type="button" class="b" id="b-exemple">Essayer avec des papiers d'exemple (fictifs)</button></p>
+    <div class="carte" id="progres" hidden aria-live="polite">
+      <p class="prog-titre" id="prog-titre">Je lis vos papiers…</p>
+      <div class="barre" role="progressbar" aria-label="Lecture des papiers" aria-valuemin="0" aria-valuemax="100" id="prog-barre"><span id="prog-rempli"></span></div>
+      <p class="petit" id="prog-txt"></p>
+    </div>
+    <div id="attente" class="carte attente" hidden></div>
+    <div class="feux" role="group" aria-label="Filtrer par verdict" id="feux"></div>
+    <ul class="anos" id="verdicts"></ul>
+    <details class="carte" id="liste-pieces"><summary>Tous mes papiers, un par un</summary><ul class="anos" id="pieces"></ul></details>
+  </section>
+
+  <section id="v-declarer" class="vue" aria-labelledby="t-declarer" data-vue="declarer" hidden>
+    <h1 id="t-declarer" class="titre">Déclarer</h1>
+    <div class="carte" id="urssaf"></div>
+    <div class="carte"><h2>Mes prochaines dates</h2><ul class="anos" id="echeances"></ul></div>
+    <div class="carte">
+      <h2>Mes livres</h2>
+      <p class="petit">Le livre des recettes est obligatoire pour tous les micro-entrepreneurs ; le registre des achats, pour ceux qui vendent des objets ou logent des clients. Vous pouvez les tenir sur ordinateur.</p>
+      <div class="ligne"><button class="b" id="b-csv-r" type="button">Livre des recettes (tableur)</button><button class="b" id="b-csv-a" type="button">Registre des achats (tableur)</button><button class="b" id="b-imprimer" type="button">Imprimer ou PDF</button></div>
+      <details><summary>Voir le livre des recettes</summary><div class="defile" id="livre-r"></div></details>
+      <details><summary>Voir le registre des achats</summary><div class="defile" id="livre-a"></div></details>
+    </div>
+    <div class="carte" id="lettres-c">
+      <h2>Lettres prêtes</h2>
+      <div class="ligne" id="lettres"></div>
+      <label for="lettre" class="vh">Lettre</label>
+      <textarea id="lettre" class="lettre" rows="14" spellcheck="true" hidden></textarea>
+      <div class="ligne" id="lettre-actions" hidden><button class="b" id="b-copier" type="button">Copier</button></div>
+      <p class="petit">Rien n'est envoyé : vous choisissez à qui donner ce courrier. Ce n'est pas un conseil juridique.</p>
+    </div>
+    <div class="carte">
+      <h2>Mes données</h2>
+      <p>Tout reste <strong>uniquement sur ce téléphone</strong>. Aucun serveur ne garde vos papiers ni vos chiffres.</p>
+      <div class="ligne"><button class="b" id="b-export" type="button">Sauvegarder (fichier)</button><label class="b" for="f-import">Restaurer</label><input id="f-import" class="vh" type="file" accept="application/json,.json"></div>
+      <button class="b" id="b-profil" type="button">Changer mes réponses</button>
+      <button class="b danger" id="b-effacer" type="button">Tout effacer de ce téléphone</button>
+      <p class="info" id="donnees-info" role="status" aria-live="polite"></p>
+    </div>
+    <details class="carte preuves" id="preuves"><summary>Détails et preuves</summary><div id="preuves-c"></div></details>
+  </section>
+
+  <section id="v-aide" class="vue" aria-labelledby="t-aide" data-vue="aide" hidden>
+    <h1 id="t-aide" class="titre">Se faire aider</h1>
+    <p>Gratuit, officiel. Un doute, une arnaque, un litige : voici à qui parler.</p>
+    <ul class="aide-l carte" id="aide"></ul>
+    <p class="petit"><a href="/methode">Méthode et sources</a> · <a href="/confidentialite">Confidentialité</a></p>
+  </section>
+</main>
+<nav class="onglets" aria-label="Rubriques">
+  <button type="button" data-onglet="jour" aria-current="page"><span aria-hidden="true">🏠</span>Aujourd'hui</button>
+  <button type="button" data-onglet="papiers"><span aria-hidden="true">📄</span>Papiers</button>
+  <button type="button" data-onglet="declarer"><span aria-hidden="true">🧾</span>Déclarer</button>
+  <button type="button" data-onglet="aide"><span aria-hidden="true">🤝</span>Aide</button>
+</nav>
+<div id="imprime" class="imprime" hidden></div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
