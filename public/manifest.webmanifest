@@ -1,0 +1,17 @@
+{
+  "name": "Compta Juste",
+  "short_name": "Compta Juste",
+  "description": "Vos comptes de micro-entrepreneur, justes et simples. Données sur votre appareil.",
+  "lang": "fr",
+  "start_url": "/app#jour",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#ffc72c",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

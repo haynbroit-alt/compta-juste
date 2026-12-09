@@ -1,0 +1,317 @@
+[
+ {
+  "id": "seuils_micro",
+  "url": "https://entreprendre.service-public.gouv.fr/actualites/A18813",
+  "http": 200,
+  "phrase": "203 100",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:24+01:00"
+ },
+ {
+  "id": "seuils_urssaf",
+  "url": "https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/toutes-les-actualites/2026--modification-des-seuils-de.html",
+  "http": 200,
+  "phrase": "83 600",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:25+01:00"
+ },
+ {
+  "id": "tva_franchise",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F21746",
+  "http": 200,
+  "phrase": "41 250",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:25+01:00"
+ },
+ {
+  "id": "loi_2025_1044",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052485808",
+  "http": 403,
+  "phrase": "93 500",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "lecture web (le site refuse curl)",
+  "le": "2026-12-05T11:21:26+01:00",
+  "note": "Lu le 5 déc. 2026 vers 11 h 30 (heure de Paris) : tableau de l'art. 293 B CGI, 85 000 / 37 500 (année précédente), 93 500 / 41 250 (année en cours)."
+ },
+ {
+  "id": "taux_micro_social",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37353",
+  "http": 200,
+  "phrase": "25,6",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:26+01:00"
+ },
+ {
+  "id": "taux_bnc_urssaf",
+  "url": "https://www.urssaf.fr/accueil/actualites/taux-cotisations-autoentrepeneur.html",
+  "http": 200,
+  "phrase": "25,6",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:27+01:00"
+ },
+ {
+  "id": "mentions_facture",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+  "http": 200,
+  "phrase": "293 B",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:27+01:00"
+ },
+ {
+  "id": "facture_electronique",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23208",
+  "http": 200,
+  "phrase": "2027",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:28+01:00"
+ },
+ {
+  "id": "delais_paiement",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
+  "http": 200,
+  "phrase": "40 €",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:28+01:00"
+ },
+ {
+  "id": "obligations_comptables",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23266",
+  "http": 200,
+  "phrase": "recettes",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:29+01:00"
+ },
+ {
+  "id": "registres",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36018",
+  "http": 200,
+  "phrase": "achats",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:29+01:00"
+ },
+ {
+  "id": "cfe_2026",
+  "url": "https://www.impots.gouv.fr/actualite/cfe-etou-ifer-2026-date-limite-de-paiement-des-avis-dimpot-le-15-decembre-2026-inclus",
+  "http": 200,
+  "phrase": "15 décembre",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:29+01:00"
+ },
+ {
+  "id": "cfe_micro",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23999",
+  "http": 200,
+  "phrase": "CFE",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:30+01:00"
+ },
+ {
+  "id": "declarer_payer",
+  "url": "https://www.autoentrepreneur.urssaf.fr/portail/accueil/une-question/toutes-les-fiches-pratiques/declarer-et-payer-mes-cotisation.html",
+  "http": 200,
+  "phrase": "trimestr",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:30+01:00"
+ },
+ {
+  "id": "regime_fiscal",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23267",
+  "http": 200,
+  "phrase": "71",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:31+01:00"
+ },
+ {
+  "id": "cfp",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23459",
+  "http": 200,
+  "phrase": "0,1",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:31+01:00"
+ },
+ {
+  "id": "faux_rib",
+  "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fraude-au-virement-ou-au-faux-rib",
+  "http": 200,
+  "phrase": "RIB",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:33+01:00"
+ },
+ {
+  "id": "arnaques_entrepreneurs",
+  "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/entrepreneurs-sachez-comment-eviter-les-arnaques",
+  "http": 403,
+  "phrase": "annuaire",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "lecture web (le site refuse curl)",
+  "le": "2026-12-05T11:21:33+01:00",
+  "note": "Lu le 5 déc. 2026 : « Arnaque aux annuaires professionnels », « fausses obligations professionnelles » (RCS, RGPD), SignalConso."
+ },
+ {
+  "id": "devis_depasse",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R24080",
+  "http": 200,
+  "phrase": "devis",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:34+01:00"
+ },
+ {
+  "id": "devis_obligatoire",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31144",
+  "http": 200,
+  "phrase": "devis",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:35+01:00"
+ },
+ {
+  "id": "aide_urssaf_ae",
+  "url": "https://www.autoentrepreneur.urssaf.fr/portail/accueil.html",
+  "http": 200,
+  "phrase": "auto",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:35+01:00"
+ },
+ {
+  "id": "aide_impots_pro",
+  "url": "https://www.impots.gouv.fr/professionnel",
+  "http": 200,
+  "phrase": "professionnel",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:35+01:00"
+ },
+ {
+  "id": "aide_cci",
+  "url": "https://www.cci.fr/",
+  "http": 403,
+  "phrase": "CCI",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "lecture web (le site refuse curl)",
+  "le": "2026-12-05T11:21:35+01:00",
+  "note": "Lu le 5 déc. 2026 : page d'accueil « CCI Chambre de commerce et d'industrie »."
+ },
+ {
+  "id": "aide_cma",
+  "url": "https://www.artisanat.fr/",
+  "http": 200,
+  "phrase": "artisan",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:36+01:00"
+ },
+ {
+  "id": "aide_mediateur_entreprises",
+  "url": "https://www.economie.gouv.fr/mediateur-des-entreprises",
+  "http": 403,
+  "phrase": "médiat",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "lecture web (le site refuse curl)",
+  "le": "2026-12-05T11:21:37+01:00",
+  "note": "Lu le 5 déc. 2026 : « Bienvenue sur le site du Médiateur des entreprises », rubrique « Contacter le Médiateur »."
+ },
+ {
+  "id": "aide_signalconso",
+  "url": "https://signal.conso.gouv.fr/",
+  "http": 200,
+  "phrase": "Signal",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:37+01:00"
+ },
+ {
+  "id": "aide_conciliateurs",
+  "url": "https://www.conciliateurs.fr/",
+  "http": 200,
+  "phrase": "concilia",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:38+01:00"
+ },
+ {
+  "id": "aide_francenum",
+  "url": "https://www.francenum.gouv.fr/",
+  "http": 200,
+  "phrase": "num",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:39+01:00"
+ },
+ {
+  "id": "aide_cybermalveillance",
+  "url": "https://www.cybermalveillance.gouv.fr/",
+  "http": 200,
+  "phrase": "cyber",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:40+01:00"
+ },
+ {
+  "id": "aide_mediation_urssaf",
+  "url": "https://www.autoentrepreneur.urssaf.fr/portail/accueil/une-question/toutes-les-fiches-pratiques/saisir-le-mediateur-des-travaill.html",
+  "http": 200,
+  "phrase": "médiateur",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "curl",
+  "le": "2026-12-05T11:21:41+01:00"
+ },
+ {
+  "id": "aide_mediateur_fiscal",
+  "url": "https://www.economie.gouv.fr/mediateur",
+  "http": 403,
+  "phrase": "médiat",
+  "phrase_trouvee": true,
+  "verifie": true,
+  "methode": "lecture web (le site refuse curl)",
+  "le": "2026-12-05T11:21:41+01:00",
+  "note": "Lu le 5 déc. 2026 : « Le Médiateur des ministères économiques et financiers » (Médiateur de Bercy)."
+ }
+]
